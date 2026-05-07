@@ -1,0 +1,134 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=EB+Garamond:ital,wght@0,400;0,600;1,400&display=swap');
+
+/* ── LWHS brand palette ───────────────────────────────────────────────── */
+:root {
+  --lwhs-gold:      #e59f4b;
+  --lwhs-black:     #000000;
+  --lwhs-blue:      #4D75C5;
+  --lwhs-grey:      #686868;
+  --lwhs-teal:      #3F808A;
+
+  --md-primary-fg-color:        var(--lwhs-gold);
+  --md-primary-fg-color--light: #f0b96e;
+  --md-primary-fg-color--dark:  #c07c28;
+  --md-accent-fg-color:         var(--lwhs-blue);
+}
+
+/* ── Typography ───────────────────────────────────────────────────────── */
+body {
+  font-family: 'EB Garamond', Georgia, serif;
+  font-size: 1.05rem;
+}
+
+h1 {
+  font-family: 'Montserrat', Helvetica, sans-serif;
+  font-weight: 700;
+  color: var(--lwhs-black);
+  letter-spacing: -0.01em;
+}
+
+h2, h3, h4, h5, h6 {
+  font-family: 'Montserrat', Helvetica, sans-serif;
+  font-weight: 600;
+}
+
+code, pre {
+  font-family: 'Consolas', 'Menlo', monospace;
+}
+
+/* ── Header ───────────────────────────────────────────────────────────── */
+.md-header {
+  background-color: var(--lwhs-black);
+  border-bottom: 3px solid var(--lwhs-gold);
+}
+
+.md-header__title {
+  font-family: 'Montserrat', Helvetica, sans-serif;
+  font-weight: 700;
+  font-size: 1.1rem;
+  letter-spacing: 0.02em;
+  color: var(--lwhs-gold);
+}
+
+/* ── Navigation ───────────────────────────────────────────────────────── */
+.md-nav__item--section > .md-nav__link {
+  font-family: 'Montserrat', Helvetica, sans-serif;
+  font-weight: 700;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--lwhs-grey);
+}
+
+.md-nav__link--active {
+  color: var(--lwhs-gold) !important;
+}
+
+/* ── Tabs ─────────────────────────────────────────────────────────────── */
+.md-tabs__link--active,
+.md-tabs__link:hover {
+  color: var(--lwhs-gold);
+}
+
+/* ── Admonitions — remap to brand palette ─────────────────────────────── */
+.md-typeset .admonition.warning,
+.md-typeset details.warning {
+  border-color: var(--lwhs-gold);
+}
+.md-typeset .admonition.warning > .admonition-title,
+.md-typeset details.warning > summary {
+  background-color: rgba(229, 159, 75, 0.15);
+}
+.md-typeset .admonition.warning > .admonition-title::before,
+.md-typeset details.warning > summary::before {
+  background-color: var(--lwhs-gold);
+}
+
+.md-typeset .admonition.tip,
+.md-typeset details.tip {
+  border-color: var(--lwhs-teal);
+}
+.md-typeset .admonition.tip > .admonition-title,
+.md-typeset details.tip > summary {
+  background-color: rgba(63, 128, 138, 0.15);
+}
+.md-typeset .admonition.tip > .admonition-title::before,
+.md-typeset details.tip > summary::before {
+  background-color: var(--lwhs-teal);
+}
+
+.md-typeset .admonition.info,
+.md-typeset details.info {
+  border-color: var(--lwhs-blue);
+}
+.md-typeset .admonition.info > .admonition-title,
+.md-typeset details.info > summary {
+  background-color: rgba(77, 117, 197, 0.12);
+}
+.md-typeset .admonition.info > .admonition-title::before,
+.md-typeset details.info > summary::before {
+  background-color: var(--lwhs-blue);
+}
+
+/* ── Footer ───────────────────────────────────────────────────────────── */
+.md-footer {
+  background-color: var(--lwhs-black);
+  border-top: 2px solid var(--lwhs-gold);
+}
+
+.md-footer-meta {
+  background-color: var(--lwhs-black);
+}
+
+/* ── Search ───────────────────────────────────────────────────────────── */
+.md-search__input {
+  border-radius: 4px;
+}
+
+/* ── Content tables ───────────────────────────────────────────────────── */
+.md-typeset table:not([class]) th {
+  background-color: var(--lwhs-black);
+  color: var(--lwhs-gold);
+  font-family: 'Montserrat', Helvetica, sans-serif;
+  font-weight: 600;
+}

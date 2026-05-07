@@ -1,0 +1,22 @@
+name: Deploy
+on:
+  push:
+    branches: [main]
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: 3.x
+      - run: pip install mkdocs-material
+      - name: Fetch grade flowcharts
+        run: |
+          mkdir -p docs/assets
+          BASE=https://raw.githubusercontent.com/jefftrevino/gradFlow/main
+          curl -sSfL "$BASE/9th/gradFlowNinth.svg"     -o docs/assets/gradFlowNinth.svg
+          curl -sSfL "$BASE/10th/gradFlowTenth.svg"    -o docs/assets/gradFlowTenth.svg
+          curl -sSfL "$BASE/11th/gradFlowEleventh.svg" -o docs/assets/gradFlowEleventh.svg
+          curl -sSfL "$BASE/12th/gradFlowTwelfth.svg"  -o docs/assets/gradFlowTwelfth.svg
+      - run: mkdocs gh-deploy --force

@@ -1,0 +1,27 @@
+site_name: LWHS Course Enrollment Guide 2026–27
+theme:
+  name: material
+  font: false
+  palette:
+    - scheme: default
+      primary: custom
+      accent: custom
+  features:
+    - navigation.sections
+    - navigation.top
+    - navigation.indexes
+    - search.highlight
+    - search.suggest
+extra_css:
+  - stylesheets/extra.css
+copyright: "Lick-Wilmerding High School — Academic Services"
+extra:
+  generator: false
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - tables
+  - attr_list
+  - toc:
+      permalink: true
