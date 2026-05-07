@@ -14,6 +14,11 @@ theme:
     - search.suggest
 extra_css:
   - stylesheets/extra.css
+plugins:
+  - search
+  - glightbox:
+      width: 90vw
+      height: auto
 copyright: "Lick-Wilmerding High School — Academic Services"
 extra:
   generator: false

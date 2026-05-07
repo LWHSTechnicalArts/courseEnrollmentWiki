@@ -1,6 +1,6 @@
 # Rising 12th Graders
 
-![12th Grade Enrollment Flowchart](../assets/gradFlowTwelfth.svg)
+![12th Grade Enrollment Flowchart](../assets/gradFlowTwelfth.svg){ .flowchart-thumb }
 
 You have **seven course selection requests per semester**. Unlike earlier grades, nothing is automatically placed on your schedule — you must select all five A–E courses yourself.
 

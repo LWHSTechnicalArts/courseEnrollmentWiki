@@ -1,6 +1,6 @@
 # Rising 10th Graders
 
-![10th Grade Enrollment Flowchart](../assets/gradFlowTenth.svg)
+![10th Grade Enrollment Flowchart](../assets/gradFlowTenth.svg){ .flowchart-thumb }
 
 You have **four course selection requests per semester**.
 

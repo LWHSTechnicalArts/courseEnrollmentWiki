@@ -1,6 +1,6 @@
 # Rising 11th Graders
 
-![11th Grade Enrollment Flowchart](../assets/gradFlowEleventh.svg)
+![11th Grade Enrollment Flowchart](../assets/gradFlowEleventh.svg){ .flowchart-thumb }
 
 You have **five course selection requests per semester**.
 

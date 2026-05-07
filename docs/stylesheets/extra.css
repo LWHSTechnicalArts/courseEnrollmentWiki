@@ -125,6 +125,44 @@ code, pre {
   border-radius: 4px;
 }
 
+/* ── Flowchart thumbnails ─────────────────────────────────────────────── */
+.md-typeset p:has(img.flowchart-thumb) {
+  max-width: 40%;
+}
+
+.md-typeset a.glightbox:has(img.flowchart-thumb) {
+  cursor: zoom-in;
+}
+
+.md-typeset img.flowchart-thumb {
+  width: 100%;
+  height: auto;
+  display: block;
+  margin: 1rem 0;
+}
+
+/* "click to expand" hint above every flowchart thumbnail */
+.md-typeset p:has(img.flowchart-thumb)::before {
+  content: "click flowchart to expand";
+  display: block;
+  font-style: italic;
+  font-size: 0.85rem;
+  color: var(--lwhs-grey);
+  margin-bottom: 0.25rem;
+}
+
+/* glightbox: constrain tall SVGs to viewport and allow scrolling */
+.glightbox-container .gslide-image {
+  overflow-y: auto;
+  max-height: 90vh;
+}
+
+.glightbox-container .gslide-image img {
+  width: 90vw;
+  height: auto;
+  max-height: none;
+}
+
 /* ── Content tables ───────────────────────────────────────────────────── */
 .md-typeset table:not([class]) th {
   background-color: var(--lwhs-black);

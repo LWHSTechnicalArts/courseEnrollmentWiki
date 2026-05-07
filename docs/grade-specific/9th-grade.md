@@ -1,6 +1,6 @@
 # Incoming 9th Graders
 
-![9th Grade Enrollment Flowchart](../assets/gradFlowNinth.svg)
+![9th Grade Enrollment Flowchart](../assets/gradFlowNinth.svg){ .flowchart-thumb }
 
 !!! info "Portal opens in May"
     The course request window for incoming 9th graders opens in **May**. Families will be notified by the Admissions Office when the portal is available — it is separate from the April window for returning students.

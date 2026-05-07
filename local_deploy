@@ -1,6 +1,9 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
+source /Users/jtrevino/miniconda3/etc/profile.d/conda.sh
+conda activate /Users/jtrevino/Projects/env/wiki
+
 mkdir -p docs/assets
 BASE=https://raw.githubusercontent.com/jefftrevino/gradFlow/main
 curl -sSfL "$BASE/9th/gradFlowNinth.svg"     -o docs/assets/gradFlowNinth.svg
@@ -8,4 +11,5 @@ curl -sSfL "$BASE/10th/gradFlowTenth.svg"    -o docs/assets/gradFlowTenth.svg
 curl -sSfL "$BASE/11th/gradFlowEleventh.svg" -o docs/assets/gradFlowEleventh.svg
 curl -sSfL "$BASE/12th/gradFlowTwelfth.svg"  -o docs/assets/gradFlowTwelfth.svg
 
+pip3 install mkdocs-material mkdocs-glightbox --quiet
 mkdocs serve
