@@ -13,8 +13,8 @@ The only English courses available to request are **electives** such as Creative
 
 Seniors must choose **one English course for each semester**. You are required to pick:
 
-- One **Fall Honors English 4** seminar
-- One **Spring Honors English 4** seminar
+- one **Fall Honors English 4** seminar
+- one **Spring Honors English 4** seminar
 
 Rank all available Honors English 4 options as alternates. If you do not list all department options, you lose scheduling priority and will be placed last.
 
